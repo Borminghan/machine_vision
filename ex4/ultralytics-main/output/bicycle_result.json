@@ -1,0 +1,35 @@
+{
+    "image_path": "bicycle.jpg",
+    "detection_time": "2025-12-26 22:56:54",
+    "image_size": {
+        "width": 2016,
+        "height": 1512
+    },
+    "num_detections": 4,
+    "detections": [
+        {
+            "id": 0,
+            "class_id": 0,
+            "class_name": "halo",
+            "confidence": 0.7517
+        },
+        {
+            "id": 1,
+            "class_id": 0,
+            "class_name": "halo",
+            "confidence": 0.7386
+        },
+        {
+            "id": 2,
+            "class_id": 0,
+            "class_name": "halo",
+            "confidence": 0.7178
+        },
+        {
+            "id": 3,
+            "class_id": 0,
+            "class_name": "halo",
+            "confidence": 0.3058
+        }
+    ]
+}

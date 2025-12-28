@@ -1,0 +1,8 @@
+path: /root/shared_bicycle  # dataset root dir
+train: images/train  # train images (relative to 'path')
+val: images/val  # val images (relative to 'path')
+test: images/val
+
+# Classes
+names:
+  0: halo
